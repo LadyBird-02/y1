@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Admin Dashboard</h2>
+
+<h3>Add Company</h3>
+
+<form id="companyForm">
+
+<input id="company_name" placeholder="Company Name">
+<input id="role" placeholder="Role">
+<input id="min_cgpa" placeholder="Minimum CGPA">
+<input id="package" placeholder="Package">
+
+<button type="submit">Add Company</button>
+
+</form>
+
+<hr>
+
+<h3>Student Applications</h3>
+
+<button onclick="loadApplications()">View Applications</button>
+
+<div id="applications"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
